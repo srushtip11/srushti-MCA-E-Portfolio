@@ -968,14 +968,14 @@ function displayAssignments(searchTerm = "") {
         actions.className = "assignment-actions";
 
         const view = document.createElement("a");
-        view.href = "assignments/" + encodeURIComponent(item.file);
+        view.href = encodeURIComponent(item.file);
         view.target = "_blank";
         view.rel = "noopener";
         view.className = "btn";
         view.textContent = "View";
 
         const download = document.createElement("a");
-        download.href = "assignments/" + encodeURIComponent(item.file);
+        download.href = encodeURIComponent(item.file);
         download.download = item.file;
         download.className = "assignment-download";
         download.textContent = "Download";
